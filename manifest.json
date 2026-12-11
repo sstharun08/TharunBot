@@ -1,0 +1,42 @@
+{
+  "display_information": {
+    "name": "Team Docs Agent",
+    "description": "Answers team questions using approved documentation",
+    "background_color": "#1F4B99"
+  },
+  "features": {
+    "bot_user": {
+      "display_name": "Docs Agent",
+      "always_online": false
+    },
+    "slash_commands": [
+      {
+        "command": "/askdocs",
+        "description": "Ask a question from team documentation",
+        "usage_hint": "How do I request access?",
+        "should_escape": false
+      },
+      {
+        "command": "/compliment",
+        "description": "Send a team compliment",
+        "should_escape": false
+      }
+    ]
+  },
+  "oauth_config": {
+    "scopes": {
+      "bot": ["app_mentions:read", "chat:write", "commands"]
+    }
+  },
+  "settings": {
+    "event_subscriptions": {
+      "bot_events": ["app_mention"]
+    },
+    "interactivity": {
+      "is_enabled": true
+    },
+    "org_deploy_enabled": false,
+    "socket_mode_enabled": true,
+    "token_rotation_enabled": false
+  }
+}

@@ -1,0 +1,4 @@
+slack-bolt>=1.21,<2
+python-dotenv
+scikit-learn
+Flask>=3.0,<4
